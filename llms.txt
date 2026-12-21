@@ -1,0 +1,16 @@
+# Muhammad Anas
+
+> AI/ML engineer and Python developer in Lahore, Pakistan. Builds voice and chat AI agents, RAG systems, Python backends and data dashboards for businesses. Works remotely.
+
+## Services
+- AI voice and chat agents that answer from a business's own policies and documents, look up orders, and escalate to a human
+- RAG (retrieval-augmented generation) systems over company documents
+- Python / Flask backends and APIs
+- Machine-learning models and Power BI dashboards
+
+## Links
+- Portfolio: https://muhammadanas-portfolio-lime.vercel.app/
+- Live voice agent demo: https://verveassist.live
+- GitHub: https://github.com/Muhammad-Anas59
+- LinkedIn: https://www.linkedin.com/in/muhammad-anas-a6bb5b2b3/
+- Contact: muhammadanasehsan@gmail.com
