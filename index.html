@@ -16,6 +16,124 @@
 <meta name="twitter:title" content="Muhammad Anas — AI/ML Engineer & Python Developer">
 <meta name="twitter:description" content="AI/ML Engineer who ships full, working systems — voice AI agents, RAG pipelines, full-stack apps, and data/BI reporting.">
 <meta name="twitter:image" content="https://muhammadanas-portfolio-lime.vercel.app/og-image.png">
+<link rel="canonical" href="https://muhammadanas-portfolio-lime.vercel.app/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Person",
+      "@id": "https://muhammadanas-portfolio-lime.vercel.app/#person",
+      "name": "Muhammad Anas",
+      "jobTitle": "AI/ML Engineer & Python Developer",
+      "url": "https://muhammadanas-portfolio-lime.vercel.app/",
+      "email": "mailto:muhammadanasehsan@gmail.com",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Lahore",
+        "addressCountry": "PK"
+      },
+      "alumniOf": {
+        "@type": "CollegeOrUniversity",
+        "name": "University of Management and Technology (UMT), Lahore"
+      },
+      "knowsAbout": [
+        "AI agents",
+        "Voice AI",
+        "Retrieval-augmented generation (RAG)",
+        "Machine learning",
+        "Python",
+        "Flask",
+        "Power BI",
+        "Chatbot development"
+      ],
+      "sameAs": [
+        "https://www.linkedin.com/in/muhammad-anas-a6bb5b2b3/",
+        "https://github.com/Muhammad-Anas59"
+      ]
+    },
+    {
+      "@type": "ProfessionalService",
+      "@id": "https://muhammadanas-portfolio-lime.vercel.app/#service",
+      "name": "Muhammad Anas - AI Agents, RAG & Python Development",
+      "url": "https://muhammadanas-portfolio-lime.vercel.app/",
+      "provider": {
+        "@id": "https://muhammadanas-portfolio-lime.vercel.app/#person"
+      },
+      "areaServed": "Worldwide (remote)",
+      "serviceType": [
+        "AI voice and chat agent development",
+        "RAG system development",
+        "Python backend development",
+        "Machine learning model development",
+        "Power BI dashboards"
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://muhammadanas-portfolio-lime.vercel.app/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Who is Muhammad Anas?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Muhammad Anas is an AI/ML engineer and Python developer based in Lahore, Pakistan. He builds voice and chat AI agents, RAG systems, Python backends and data dashboards, and works remotely with clients."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What AI services does Muhammad Anas offer?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "He builds AI voice and chat agents that answer customers from a business's own policies and documents, look up orders, and hand off to a human for sensitive cases. He also builds RAG (retrieval-augmented generation) systems over company documents, Python and Flask backends and APIs, machine-learning models, and Power BI dashboards."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can an AI chatbot answer customer questions using my own policies and FAQs?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. His agents use retrieval-augmented generation with Gemini embeddings and FAISS, so they answer from your own documents, point to the source, flag when two of your documents contradict each other, and escalate angry or sensitive messages to a human."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do you offer a free demo?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Send your FAQs or policy documents by email or WhatsApp and Anas will turn them into a working chat agent you can try, at no cost and with no obligation."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does Muhammad Anas work with international clients?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. He does remote client work across Pakistan, Australia and Canada time zones, with clear written updates and a working demo early in the project."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What has Muhammad Anas built?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Projects include Verve, a live voice support agent (verveassist.live); an AI support agent for Shopify stores with an automated 59-case evaluation suite; a document question-answering assistant using RAG; Loanlytics, a credit-risk model with 0.864 cross-validated ROC-AUC; and a multi-branch hotel reservation system."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How can I contact Muhammad Anas?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Email muhammadanasehsan@gmail.com, message on WhatsApp at 0319-4794080, or connect on LinkedIn at linkedin.com/in/muhammad-anas-a6bb5b2b3."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230b0e14'/%3E%3Ctext x='16' y='22' font-family='monospace' font-size='16' font-weight='700' fill='%23e8a33d' text-anchor='middle'%3EMA%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -450,6 +568,14 @@
 
   .reveal{opacity:0; transform:translateY(14px); transition:opacity .5s ease, transform .5s ease;}
   .reveal.in{opacity:1; transform:translateY(0);}
+  .faq-list{display:grid; gap:10px;}
+  .faq-item{border:1px solid var(--border); border-radius:8px; background:var(--surface); padding:0 18px;}
+  .faq-item > summary{cursor:pointer; list-style:none; padding:16px 0; font-size:15px; font-weight:600; color:var(--text); display:flex; justify-content:space-between; align-items:baseline; gap:16px;}
+  .faq-item > summary::-webkit-details-marker{display:none;}
+  .faq-item > summary::after{content:"+"; font-family:var(--mono); color:var(--teal); flex-shrink:0;}
+  .faq-item[open] > summary::after{content:"\2212";}
+  .faq-item > summary:hover{color:var(--amber);}
+  .faq-item p{margin:0 0 16px; color:var(--text-dim); font-size:14.5px; line-height:1.65;}
 </style>
 </head>
 <body>
@@ -513,7 +639,7 @@
           <a href="https://www.linkedin.com/in/muhammad-anas-a6bb5b2b3/" class="btn icon" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6.94 5a2 2 0 1 1-4-.002 2 2 0 0 1 4 .002zM7 8.48H3V21h4V8.48zm6.32 0H9.34V21h3.94v-6.57c0-3.66 4.77-3.96 4.77 0V21H22v-7.93c0-6.17-7.06-5.94-8.68-2.91V8.48z"/></svg></a>
         </div>
 
-        <p class="trust-line">Live at <a href="https://verveassist.live" target="_blank" rel="noopener">verveassist.live</a><span class="sep">·</span>98% pass rate on 59 automated tests</p>
+        <p class="trust-line">Live at <a href="https://verveassist.live" target="_blank" rel="noopener">verveassist.live</a><span class="sep">·</span>59/59 automated tests passing</p>
 
         <div class="console" role="group" aria-label="Interactive demo of the voice support agent pipeline">
           <div class="console-bar">
@@ -543,7 +669,7 @@
             </div>
             <div>
               <p class="hero-item-title">RAG &amp; Retrieval Systems</p>
-              <p class="hero-item-desc">Gemini embeddings, FAISS indexing &amp; cross-source conflict detection at 96% retrieval accuracy.</p>
+              <p class="hero-item-desc">Gemini embeddings, FAISS indexing &amp; cross-source conflict detection at 96.7% retrieval accuracy.</p>
             </div>
           </div>
           <div class="hero-item">
@@ -561,7 +687,7 @@
             </div>
             <div>
               <p class="hero-item-title">Data &amp; BI Reporting</p>
-              <p class="hero-item-desc">Power BI / DAX dashboards, Matplotlib reporting, automated eval harnesses at a 98% pass rate.</p>
+              <p class="hero-item-desc">Power BI / DAX dashboards, Matplotlib reporting, automated eval harnesses passing 59/59 tests.</p>
             </div>
           </div>
         </div>
@@ -622,7 +748,7 @@
         </div>
         <div class="project-stat-row">
           <div class="project-stat"><span class="project-stat-num">real-time</span><span class="project-stat-label">voice conversation loop</span></div>
-          <div class="project-stat"><span class="project-stat-num">98%</span><span class="project-stat-label">RAG accuracy (reused core)</span></div>
+          <div class="project-stat"><span class="project-stat-num">59/59</span><span class="project-stat-label">eval tests (reused core)</span></div>
           <div class="project-stat"><span class="project-stat-num">live</span><span class="project-stat-label">Shopify order lookup</span></div>
         </div>
         <ul>
@@ -648,7 +774,7 @@
         </div>
         <p class="project-meta" style="margin-bottom:10px;">2026 · Lahore</p>
         <p class="project-stack">Flask · Gemini API · FAISS · Shopify Admin API · RAG</p>
-        <p class="project-outcome">Answers only from a brand&#39;s own policies, catches contradictions between its sources, and passes 98% of its automated evaluation cases against the live pipeline.</p>
+        <p class="project-outcome">Answers only from a brand&#39;s own policies, catches contradictions between its sources, and passes all 59 of its automated evaluation cases against the live pipeline.</p>
         <div class="shots">
           <div class="shots-bar"><span class="dot r"></span><span class="dot y"></span><span class="dot g"></span><span class="shots-bar-title">verve-athletics.demo — live screenshots</span></div>
           <div class="shots-grid">
@@ -658,7 +784,7 @@
           </div>
         </div>
         <div class="project-stat-row">
-          <div class="project-stat"><span class="project-stat-num">58/59</span><span class="project-stat-label">eval cases passing</span></div>
+          <div class="project-stat"><span class="project-stat-num">59/59</span><span class="project-stat-label">eval cases passing</span></div>
           <div class="project-stat"><span class="project-stat-num">5</span><span class="project-stat-label">independent subsystems</span></div>
           <div class="project-stat"><span class="project-stat-num">live</span><span class="project-stat-label">Shopify order lookup</span></div>
         </div>
@@ -668,7 +794,7 @@
           <div class="eval-row"><span>Policy Q&amp;A</span><span class="eval-result">24/24</span></div>
           <div class="eval-row"><span>Conflict detection</span><span class="eval-result">6/6</span></div>
           <div class="eval-row"><span>Router (order vs. policy classification)</span><span class="eval-result">10/10</span></div>
-          <div class="eval-row"><span>Sentiment/urgency detection</span><span class="eval-result">11/12</span></div>
+          <div class="eval-row"><span>Sentiment/urgency detection</span><span class="eval-result">12/12</span></div>
           <div class="eval-row"><span>Order lookup</span><span class="eval-result">7/7</span></div>
         </div>
         </details>
@@ -681,7 +807,7 @@
           <li>Live order status lookup against the Shopify Admin API, routed automatically from policy questions by a classifier</li>
           <li>Sentiment/urgency detection escalates angry or legal-sounding messages to a human immediately, regardless of answer confidence</li>
           <li>Every answer ships with a citation trail back to its source document and a retrieval confidence score — no black box</li>
-          <li>Ships with an admin dashboard (tickets, analytics, resolution rate) backed by a 59-case automated evaluation harness run against the live pipeline, not mocked — 98% passing</li>
+          <li>Ships with an admin dashboard (tickets, analytics, resolution rate) backed by a 59-case automated evaluation harness run against the live pipeline, not mocked — 59/59 passing</li>
           <li>Built to be dropped into any Shopify store: swap the policy docs, re-embed, connect that store's Shopify credentials — zero code changes</li>
         </ul>
         </details>
@@ -693,7 +819,7 @@
           <span class="project-meta">2026 · Lahore</span>
         </div>
         <p class="project-stack">Flask · Gemini API · FAISS · SQLite · Docker</p>
-        <p class="project-outcome">Answers questions from company documents at 96% retrieval accuracy across 28 documents, and flags cross-source contradictions instead of guessing.</p>
+        <p class="project-outcome">Answers questions from company documents at 96.7% retrieval accuracy across 28 documents, and flags cross-source contradictions instead of guessing.</p>
         <div class="shots">
           <div class="shots-bar"><span class="dot r"></span><span class="dot y"></span><span class="dot g"></span><span class="shots-bar-title">sellerdocs-ai — app screenshots</span></div>
           <div class="shots-grid">
@@ -705,7 +831,7 @@
         <div class="project-stat-row">
           <div class="project-stat"><span class="project-stat-num">28</span><span class="project-stat-label">documents indexed</span></div>
           <div class="project-stat"><span class="project-stat-num">82</span><span class="project-stat-label">chunks indexed</span></div>
-          <div class="project-stat"><span class="project-stat-num">96%</span><span class="project-stat-label">retrieval accuracy</span></div>
+          <div class="project-stat"><span class="project-stat-num">96.7%</span><span class="project-stat-label">retrieval accuracy</span></div>
         </div>
         <ul>
           <li>Built a RAG-based Q&amp;A system answering questions from company documents and flagging cross-source contradictions</li>
@@ -713,7 +839,7 @@
         </ul>
         <details class="more"><summary>2 more details</summary>
         <ul>
-          <li>Built an evaluation module tracking retrieval accuracy at 96% via automated test queries</li>
+          <li>Built an evaluation module tracking retrieval accuracy at 96.7% via automated test queries</li>
           <li>Secured with CSRF protection, rate-limited login, and Gemini retry-with-backoff; containerized with Docker for one-command deployment</li>
         </ul>
         </details>
@@ -948,9 +1074,24 @@
   </div>
 </section>
 
+<section id="faq">
+  <div class="wrap">
+    <div class="sec-head reveal"><span class="sec-tag">08</span><h2>frequently asked questions</h2></div>
+    <div class="faq-list reveal">
+      <details class="faq-item"><summary>Who is Muhammad Anas?</summary><p>Muhammad Anas is an AI/ML engineer and Python developer based in Lahore, Pakistan. He builds voice and chat AI agents, RAG systems, Python backends and data dashboards, and works remotely with clients.</p></details>
+      <details class="faq-item"><summary>What AI services does Muhammad Anas offer?</summary><p>He builds AI voice and chat agents that answer customers from a business's own policies and documents, look up orders, and hand off to a human for sensitive cases. He also builds RAG (retrieval-augmented generation) systems over company documents, Python and Flask backends and APIs, machine-learning models, and Power BI dashboards.</p></details>
+      <details class="faq-item"><summary>Can an AI chatbot answer customer questions using my own policies and FAQs?</summary><p>Yes. His agents use retrieval-augmented generation with Gemini embeddings and FAISS, so they answer from your own documents, point to the source, flag when two of your documents contradict each other, and escalate angry or sensitive messages to a human.</p></details>
+      <details class="faq-item"><summary>Do you offer a free demo?</summary><p>Yes. Send your FAQs or policy documents by email or WhatsApp and Anas will turn them into a working chat agent you can try, at no cost and with no obligation.</p></details>
+      <details class="faq-item"><summary>Does Muhammad Anas work with international clients?</summary><p>Yes. He does remote client work across Pakistan, Australia and Canada time zones, with clear written updates and a working demo early in the project.</p></details>
+      <details class="faq-item"><summary>What has Muhammad Anas built?</summary><p>Projects include Verve, a live voice support agent (verveassist.live); an AI support agent for Shopify stores with an automated 59-case evaluation suite; a document question-answering assistant using RAG; Loanlytics, a credit-risk model with 0.864 cross-validated ROC-AUC; and a multi-branch hotel reservation system.</p></details>
+      <details class="faq-item"><summary>How can I contact Muhammad Anas?</summary><p>Email muhammadanasehsan@gmail.com, message on WhatsApp at 0319-4794080, or connect on LinkedIn at linkedin.com/in/muhammad-anas-a6bb5b2b3.</p></details>
+    </div>
+  </div>
+</section>
+
 <footer id="contact">
   <div class="wrap">
-    <div class="sec-head reveal"><span class="sec-tag">08</span><h2>get in touch</h2></div>
+    <div class="sec-head reveal"><span class="sec-tag">09</span><h2>get in touch</h2></div>
     <div class="open-banner reveal">
       <span class="pulse" aria-hidden="true"></span>
       <div class="ob-text">
